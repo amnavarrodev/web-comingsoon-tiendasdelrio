@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiendas del Río - Próximamente</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="decorations">
+        <div class="grid-pattern"></div>
+        <div class="glow-1"></div>
+        <div class="glow-2"></div>
+    </div>
+
+    <header class="container header">
+        <div class="logo">
+            <div class="logo-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            </div>
+            <span class="logo-title">Tiendas del Río</span>
+        </div>
+        <div class="location-tag">📍 Santa Lucía y Zonas Vecinas</div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="badge-news"><div class="pulse-dot"></div>Un nuevo paseo comercial para nuestra zona</div>
+            <h1>La vitrina comercial donde todos los <span>emprendedores</span> se encuentran.</h1>
+            <p class="lead-text">Estamos preparando un espacio digital para descubrir comercios, emprendimientos y productos de nuestra comunidad desde un solo lugar.</p>
+
+            <div class="form-container">
+                <form id="notify-form" class="notify-form" onsubmit="processForm(event)">
+                    <input type="email" id="user-email" placeholder="Tu correo electrónico empresarial..." required>
+                    <button type="submit">Quiero enterarme</button>
+                </form>
+            </div>
+            <div id="feedback"></div>
+        </section>
+
+        <section class="features-grid">
+            <div class="card">
+                <div class="card-icon" style="color: #06b6d4;">🏠</div>
+                <h3>Sitio Web Propio</h3>
+                <p>Tu negocio tendrá una URL exclusiva limpia (tiendasdelrio.com/tu-marca) para exponer tus catálogos de manera elegante y directa.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon" style="color: #14b8a6;">👥</div>
+                <h3>Accesos Multi-usuario</h3>
+                <p>Configura tu equipo de trabajo. Permite que tus colaboradores carguen stock y gestionen productos sin tocar configuraciones clave.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon" style="color: #10b981;">🤝</div>
+                <h3>Efecto Feria Vecinal</h3>
+                <p>Los clientes saltan fluidamente de una vitrina a otra mediante nuestro motor integrado, captando nuevos compradores locales.</p>
+            </div>
+        </section>
+
+        <section class="places-section">
+            <div class="title-block">
+                <h2>Un paseo que nace cerca de casa</h2>
+                <p class="places-intro">Tiendas del Río está pensado para conectar a los comercios de Santa Lucía y las localidades que dan vida a la región.</p>
+            </div>
+
+            <div class="places-grid">
+                <article class="place-card">
+                    <img class="place-image" src="https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_Santa_Luc%C3%ADa%2C_Canelones.jpg?width=1200" alt="Parroquia San Juan Bautista de Santa Lucía" loading="lazy" onerror="this.onerror=null;this.src='santa-lucia-rambla.svg';">
+                    <div class="place-content"><h3>Santa Lucía</h3><p>La Parroquia San Juan Bautista, uno de los lugares más reconocibles de la ciudad y su patrimonio.</p></div>
+                </article>
+                <article class="place-card">
+                    <img class="place-image" src="https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%ADo_Santa_Luc%C3%ADa%2C_25_de_Agosto_con_sus_dos_puentes%2C_%22chico%22_y_ferroviario.JPG?width=1200" alt="Los dos puentes sobre el río Santa Lucía en 25 de Agosto" loading="lazy" onerror="this.onerror=null;this.src='puente-25-de-agosto.svg';">
+                    <div class="place-content"><h3>25 de Agosto</h3><p>Los puentes sobre el río Santa Lucía, una imagen que identifica a la localidad y a sus vecinos.</p></div>
+                </article>
+            </div>
+            <p class="photo-credit">Fotografías: Wikimedia Commons. Si una imagen externa no carga, se muestra una alternativa local.</p>
+        </section>
+
+        <section class="faq-wrap">
+            <div class="title-block faq-title"><h2>Preguntas Frecuentes</h2></div>
+
+            <div class="faq-box">
+                <button class="faq-btn" onclick="toggleAccordion(this)">¿Tengo que pagar comisiones por mis ventas?</button>
+                <div class="faq-answer"><p>No, ninguna comisión. Tiendas del Río opera bajo una modalidad de suscripción de tarifa plana. Todas las transacciones y cobros se acuerdan de forma directa entre tú y tu cliente.</p></div>
+            </div>
+
+            <div class="faq-box">
+                <button class="faq-btn" onclick="toggleAccordion(this)">¿Cómo compran los vecinos a través de la plataforma?</button>
+                <div class="faq-answer"><p>Al interesarse por un producto de tu vitrina, el cliente pulsa el botón integrado. Este abre un chat directo en tu WhatsApp con los datos, fotos y precios listos, facilitando el cierre de la compra inmediata.</p></div>
+            </div>
+
+            <div class="faq-box">
+                <button class="faq-btn" onclick="toggleAccordion(this)">¿Puedo otorgar permisos específicos a mis empleados?</button>
+                <div class="faq-answer"><p>Sí, totalmente. Podrás invitar a tus colaboradores para que editen información rutinaria del inventario sin acceso a tus datos de facturación.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container"><p>&copy; 2026 Tiendas del Río. Desarrollado con software a medida para potenciar la transformación digital de nuestra comunidad.</p></div>
+    </footer>
+</body>
+</html>
