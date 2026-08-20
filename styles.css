@@ -220,53 +220,23 @@ h1 span {
     box-shadow: 0 15px 35px -5px rgba(8, 127, 140, 0.18);
 }
 
-.notify-form {
-    display: flex;
-    width: 100%;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-.form-container input {
-    flex: 1;
-    border: none;
-    padding: 16px;
-    font-size: 15px;
-    background-color: #f8fafc;
-    border-radius: var(--radius-sm);
-    outline: none;
-    color: var(--text-main);
-    transition: var(--transition);
-}
-
-.form-container input:focus {
-    background-color: var(--white);
-    box-shadow: inset 0 0 0 2px rgba(8, 127, 140, 0.15);
-}
-
-.form-container button {
+.whatsapp-button {
     background: linear-gradient(90deg, var(--primary), #42a89d);
     color: var(--white);
     border: none;
-    padding: 0 28px;
+    padding: 16px 28px;
     font-size: 15px;
     font-weight: 600;
     border-radius: var(--radius-sm);
     cursor: pointer;
     transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
 }
 
-.form-container button:hover {
+.whatsapp-button:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 15px rgba(20, 184, 166, 0.2);
-}
-
-#feedback {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--primary-dark);
-    min-height: 24px;
-    margin-bottom: 60px;
 }
 
 .features-grid {
@@ -417,7 +387,6 @@ h1 span {
     h1 { font-size: 38px; }
     .lead-text { font-size: 16px; }
     .form-container { flex-direction: column; padding: 10px; }
-    .notify-form { flex-direction: column; }
     .header { flex-direction: column; gap: 20px; text-align: center; }
 }
 
